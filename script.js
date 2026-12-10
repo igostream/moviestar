@@ -10,7 +10,7 @@ const resultCount = document.getElementById("resultCount");
 
 async function loadVideos() {
   try {
-    const response = await fetch("https://shiny-resonance-3716.dikinourmanwahyudi03.workers.dev/api/videos", { cache: "no-store" });
+    const response = await fetch("https://cdn.bixsm0m.biz.id/api/videos", { cache: "no-store" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     allVideos = await response.json();
     renderVideos();
